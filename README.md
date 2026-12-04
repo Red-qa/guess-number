@@ -5,3 +5,5 @@
 - `src/` — код игры на TypeScript, его не меняют.
 - `docs/` — сюда игра собирается; тут же `game.json` с текстами — тема, приветствие, режимы и сообщения.
 - `npm install` — один раз, ставит сборщик; `npm start` — собрать и сыграть в терминале; `npm test` — проверить игру.
+  Адрес файла docs/game.json
+- https://github.com/Red-qa/guess-number/blob/0a6c5cc35137c7dabd53cbe65be2f471e278a33e/docs/game.json

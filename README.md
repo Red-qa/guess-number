@@ -7,5 +7,5 @@
 - quick быстрый режим
 - `npm install` — один раз, ставит сборщик; `npm start` — собрать и сыграть в терминале; `npm test` — проверить игру.
   Адрес файла docs/game.json
-  
+  Есть тема Футбол
 - https://github.com/Red-qa/guess-number/blob/main/docs/game.json

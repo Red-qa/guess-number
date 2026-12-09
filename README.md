@@ -11,3 +11,7 @@
 - **npm install** — один раз, ставит сборщик;
 - **npm start** — собрать и сыграть в терминале;
 - **npm test** — проверить игру.
+
+![Партия в терминале](images/screenshot.png)
+
+Тексты игры — в файле [docs/game.json](docs/game.json).

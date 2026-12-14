@@ -6,7 +6,12 @@
 
 > [!WARNING]
 > Нужен Node.js 24.12 или новее.
+> 
 [Сыграть в браузере](https://Red-qa.github.io/guess-number/)
+> 
+> ![Игра в браузере](images/web.png)
+> 
+> 
 ## Как запустить
 
 ```bash

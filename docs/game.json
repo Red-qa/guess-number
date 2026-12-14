@@ -1,6 +1,6 @@
 {
   "theme": "Горы",
-  "greeting": "Я загадал супер число. Угадаешь какое?",
+  "greeting": "Привет, Саня! Режимы: classic, quick",
   "modes": {
     "classic": {
       "min": 1,

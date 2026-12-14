@@ -9,7 +9,7 @@
 > 
 [Сыграть в браузере](https://Red-qa.github.io/guess-number/)
 > 
-> ![Игра в браузере](images/web.png)
+> ![Игра в браузере](images/modes.png)
 > 
 > 
 ## Как запустить
